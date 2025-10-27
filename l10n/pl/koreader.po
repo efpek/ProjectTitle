@@ -20,7 +20,7 @@ msgstr "Książka"
 
 # main.lua
 msgid "Project: Title"
-msgstr "Projekt: Tytuł"
+msgstr "Project: Title"
 
 msgid "Decrease Items Per Page"
 msgstr "Zmniejsz elementy na stronę"
@@ -71,13 +71,13 @@ msgid "Show pages read instead of progress %"
 msgstr "Pokaż przeczytane strony zamiast postępu %"
 
 msgid "Show file info instead of pages or progress %"
-msgstr "Pokaż informacje o pliku zamiast stron lub postępu %"
+msgstr "Pokaż info o pliku zamiast stron lub postępu %"
 
 msgid "Show progress % instead of progress bars"
 msgstr "Pokaż postęp % zamiast pasków postępu"
 
 msgid "Always show maximum length progress bars"
-msgstr "Zawsze pokazuj paski postępu maksymalnej długości"
+msgstr "Zawsze pokazuj paski postępu maks. długości"
 
 msgid "Use custom book status screen"
 msgstr "Użyj niestandardowego ekranu statusu książki"
@@ -101,7 +101,7 @@ msgid "Cache database"
 msgstr "Baza danych pamięci podręcznej"
 
 msgid "Scan home folder for new books automatically"
-msgstr "Automatycznie zeskanuj folder główny w poszukiwaniu nowych książek"
+msgstr "Automatycznie skanuj główny folder książek"
 
 msgid "Empty cache"
 msgstr "Wyczyść pamięć podręczną"
